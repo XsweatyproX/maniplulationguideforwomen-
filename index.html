@@ -1,2 +1,582 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AFRAH | The Relationship Guide</title><style>
-:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#190e15;color:#fff1e7;font:16px/1.6 system-ui,sans-serif}main{max-width:760px;margin:auto;padding:32px 22px 70px}header{display:flex;justify-content:space-between;align-items:center;color:#e5ba87}header b{letter-spacing:.35em;font:22px Georgia}h1{font:clamp(48px,9vw,86px)/.98 Georgia;margin:25px 0}h2{font:34px Georgia}p{color:#ddc8c8}.hero{padding:65px 0 45px}.eyebrow{color:#e5ba87;letter-spacing:.2em;font-size:12px}.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}.plan{border:1px solid #66434d;border-radius:18px;padding:23px;background:#281820}.price{font:42px Georgia;color:#e5ba87}.button,button{display:block;width:100%;border:0;border-radius:30px;padding:15px;background:#e5ba87;color:#27151b;text-align:center;font-weight:700;cursor:pointer;text-decoration:none;margin-top:18px}.payment{display:none;margin-top:24px;border:1px solid #66434d;padding:22px;border-radius:18px}.payment.open{display:block}small{color:#c6aeb3}button:focus-visible{outline:3px solid white} </style><main><header><b>AFRAH</b><small>RELATIONSHIP GUIDE</small></header><section class="hero"><div class="eyebrow">CONFIDENCE · CLARITY · CONNECTION</div><h1>Love with<br>clarity.</h1><p>A relationship guide for understanding your feelings, communicating honestly and deciding whether reconnecting with an ex is right for you.</p><button onclick="document.querySelector('.plans').scrollIntoView({behavior:'smooth'})">Explore the plans</button></section><h2>Choose your plan.</h2><div class="plans"><article class="plan"><small>01 / PRO</small><h2>Pro Plan</h2><div class="price">$39.99</div><p>Relationship guidance. Detailed course contents to be confirmed before payment.</p><button onclick="choose('Pro Plan — $39.99')">Select Pro</button></article><article class="plan"><small>02 / PREMIUM</small><h2>Premium Plan</h2><div class="price">$100</div><p>Premium enrollment. Additional benefits to be confirmed before payment.</p><button onclick="choose('Premium Plan — $100')">Select Premium</button></article></div><section class="payment" id="payment"><h2>Bank transfer</h2><p id="selection"></p><p>Account number: <strong>7055225548</strong><br>Bank/provider: <strong>PalmPay (as supplied)</strong></p><p>Confirm the account name, accepted currency, exchange rate and exact course benefits before transferring. Payment is not automatically verified on this page.</p><button onclick="copyDetails()">Copy transfer details</button><p id="status" role="status"></p><button onclick="showBook()">I have paid — open demo course</button><div id="book" hidden><p>Demo access only. No payment has been verified.</p><a class="button" download="afrah-relationship-course.pdf" href="data:application/pdf;base64,JVBERi0xLjQKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAovQmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEgL1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMgMTQgMCBSIC9NZWRpYUJveCBbIDAgMCA0MzIgNjEyIF0gL1BhcmVudCAxMyAwIFIgL1Jlc291cmNlcyA8PAovRm9udCAxIDAgUiAvUHJvY1NldCBbIC9QREYgL1RleHQgL0ltYWdlQiAvSW1hZ2VDIC9JbWFnZUkgXQo+PiAvUm90YXRlIDAgL1RyYW5zIDw8Cgo+PiAKICAvVHlwZSAvUGFnZQo+PgplbmRvYmoKNSAwIG9iago8PAovQ29udGVudHMgMTUgMCBSIC9NZWRpYUJveCBbIDAgMCA0MzIgNjEyIF0gL1BhcmVudCAxMyAwIFIgL1Jlc291cmNlcyA8PAovRm9udCAxIDAgUiAvUHJvY1NldCBbIC9QREYgL1RleHQgL0ltYWdlQiAvSW1hZ2VDIC9JbWFnZUkgXQo+PiAvUm90YXRlIDAgL1RyYW5zIDw8Cgo+PiAKICAvVHlwZSAvUGFnZQo+PgplbmRvYmoKNiAwIG9iago8PAovQ29udGVudHMgMTYgMCBSIC9NZWRpYUJveCBbIDAgMCA0MzIgNjEyIF0gL1BhcmVudCAxMyAwIFIgL1Jlc291cmNlcyA8PAovRm9udCAxIDAgUiAvUHJvY1NldCBbIC9QREYgL1RleHQgL0ltYWdlQiAvSW1hZ2VDIC9JbWFnZUkgXQo+PiAvUm90YXRlIDAgL1RyYW5zIDw8Cgo+PiAKICAvVHlwZSAvUGFnZQo+PgplbmRvYmoKNyAwIG9iago8PAovQ29udGVudHMgMTcgMCBSIC9NZWRpYUJveCBbIDAgMCA0MzIgNjEyIF0gL1BhcmVudCAxMyAwIFIgL1Jlc291cmNlcyA8PAovRm9udCAxIDAgUiAvUHJvY1NldCBbIC9QREYgL1RleHQgL0ltYWdlQiAvSW1hZ2VDIC9JbWFnZUkgXQo+PiAvUm90YXRlIDAgL1RyYW5zIDw8Cgo+PiAKICAvVHlwZSAvUGFnZQo+PgplbmRvYmoKOCAwIG9iago8PAovQ29udGVudHMgMTggMCBSIC9NZWRpYUJveCBbIDAgMCA0MzIgNjEyIF0gL1BhcmVudCAxMyAwIFIgL1Jlc291cmNlcyA8PAovRm9udCAxIDAgUiAvUHJvY1NldCBbIC9QREYgL1RleHQgL0ltYWdlQiAvSW1hZ2VDIC9JbWFnZUkgXQo+PiAvUm90YXRlIDAgL1RyYW5zIDw8Cgo+PiAKICAvVHlwZSAvUGFnZQo+PgplbmRvYmoKOSAwIG9iago8PAovQ29udGVudHMgMTkgMCBSIC9NZWRpYUJveCBbIDAgMCA0MzIgNjEyIF0gL1BhcmVudCAxMyAwIFIgL1Jlc291cmNlcyA8PAovRm9udCAxIDAgUiAvUHJvY1NldCBbIC9QREYgL1RleHQgL0ltYWdlQiAvSW1hZ2VDIC9JbWFnZUkgXQo+PiAvUm90YXRlIDAgL1RyYW5zIDw8Cgo+PiAKICAvVHlwZSAvUGFnZQo+PgplbmRvYmoKMTAgMCBvYmoKPDwKL0NvbnRlbnRzIDIwIDAgUiAvTWVkaWFCb3ggWyAwIDAgNDMyIDYxMiBdIC9QYXJlbnQgMTMgMCBSIC9SZXNvdXJjZXMgPDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1hZ2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2JqCjExIDAgb2JqCjw8Ci9QYWdlTW9kZSAvVXNlTm9uZSAvUGFnZXMgMTMgMCBSIC9UeXBlIC9DYXRhbG9nCj4+CmVuZG9iagoxMiAwIG9iago8PAovQXV0aG9yIChcKGFub255bW91c1wpKSAvQ3JlYXRpb25EYXRlIChEOjIwMjYxMjI4MDEzMjIzKzAwJzAwJykgL0NyZWF0b3IgKFwodW5zcGVjaWZpZWRcKSkgL0tleXdvcmRzICgpIC9Nb2REYXRlIChEOjIwMjYxMjI4MDEzMjIzKzAwJzAwJykgL1Byb2R1Y2VyIChSZXBvcnRMYWIgUERGIExpYnJhcnkgLSBcKG9wZW5zb3VyY2VcKSkgCiAgL1N1YmplY3QgKFwodW5zcGVjaWZpZWRcKSkgL1RpdGxlIChcKGFub255bW91c1wpKSAvVHJhcHBlZCAvRmFsc2UKPj4KZW5kb2JqCjEzIDAgb2JqCjw8Ci9Db3VudCA3IC9LaWRzIFsgNCAwIFIgNSAwIFIgNiAwIFIgNyAwIFIgOCAwIFIgOSAwIFIgMTAgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iagoxNCAwIG9iago8PAovRmlsdGVyIFsgL0FTQ0lJODVEZWNvZGUgL0ZsYXRlRGVjb2RlIF0gL0xlbmd0aCA2MDkKPj4Kc3RyZWFtCkdhdD0mNGBCKC8mRGQ6OGhXUFo1LCJlKTlVUVxWNW04K0w2VFZYbWlSUT1SWyxnbiE8ITtaQFBkQyVAKUw1MUEyK1BpVUZmMjNbUixMVE1PXmpVakkjNkBccGtvYUxgZDxycDJCKDoza3JfP0tTV2o6YnFZJT9ebGM8ImRsNj5sPnE9V3BGOFkySyReYFh1aXMiclM7ZUo2Oi4lNzU5RlA7SiZxQ2lIRVtaXFVBX1hJXnFjOUtdWDptP2hLZmIjRzlUVG5ybll0bmZURzIyR3U1VjxqJDJKJm0kQCJqRDZ0UD0+aT4kT1RsUFtaXzk7X0klRiMpLVEvOCxBXEM4P2tHZTBAQiFzVD0nP2grY1NUcVJZY0M7TVBDOz1NYVxeYlRnSmAmKWRaUTQqajolLm4rKiUsTkRkSz0mYkdpSEZgKktBbUlBMV1ydSIuLVQ1KGdhTUtAXUxkSkQpSVszLzxvSVkoOz4sVi1yMkVVazdLX2BabldRNUhYXFFFNScidDttUk4nIj9zXV8rSiVLTEgwVzYmZTdlYyRyUUkvci0rZz1bOTcuW1RtVUpYQkRZRlonTzdJNWddVCNtSkk7Iz5lXTl1KTU3JVUpQEdOVGBacm5JLkU1XkxmPGdWWyRfXF06KjNUXzhranJQb0Z1bFZSITYlQSgwPFRuKkhZU2plZysnLHBgMCsuaVg/ISRwV1BOWF9gJTpEIk5hcW5qY0xUbSxwVnQzO11hKU1MXl9DL2FZcEZbbCpRJWhMSyUwXWVjLCtSJXJOS2FnVD4yJEozUEZxSWdZJjVQT1JYVGB+PmVuZHN0cmVhbQplbmRvYmoKMTUgMCBvYmoKPDwKL0ZpbHRlciBbIC9BU0NJSTg1RGVjb2RlIC9GbGF0ZURlY29kZSBdIC9MZW5ndGggNDk1Cj4+CnN0cmVhbQpHYXQlXV1sKVVaJjs5cS1NQ0crM0A3WjpQV3NmLE0uUToqOlw0SyVcZTs4YEVhV2BCaWhgYV11Kjd1a1IwRjE0YkVdR3JRWFQ1N0RkXlBjdERbakYwKEQlM1ImIyNAV0YsL040bjhvNiljQz8tKiQ+UUZWYk5hXEcncHFmVFFYRV4mK3RLbz4mIzpITDk5W0ZiWjRgbWhaO08wPi5rXjxxYXFESG9CMyQrXWxgXmdaQCptKStTRVc1MnExSWdORk1GYUYtQHIxdDRUUz9kcFAuKChnJz9TTk88UVxLWD5VbztvQittal8pZDdjP289XGhHJzg+PWJPc2BfNEorPDFuI3U4RW1qNk9iXVw7TXNmWUpIUiNXJGQ6N00+NkxCblBYZUlbV14vUk9pZ0EjKjQ1KC1ZVnNFZHVtdGdgPGlTJWlWUkE9U3QiZ2trNi1AWD1wYCdnWkVkPCdcOkBtMyY2L2YlX3Q1MGJVXyI9ZThIKlZNP1RAKFcvVygxYzdgNk9oKlJeVlxSTCNsNVpvXG5gSCVkU0ljPjNYUDI+UG5zQko6OGRMPmhxNCYkTVl0VXExN14oVUc8JzFAaDt0cDxlbVlTRDM5a2ZpYlc1XiNRLUoqMiknOy9HKSM9bFlcPjgwKS8wYExPViImZiY2fj5lbmRzdHJlYW0KZW5kb2JqCjE2IDAgb2JqCjw8Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDQ4OQo+PgpzdHJlYW0KR2FzMkU2I1lMMyUjKzBHKCU5Y2JLNGk6dUNgY2xTNG1mUSteYjM1WTJKb0tkLFlzU2VwPjpxOmdBaWYwSzdFcTZqPE9JYEpXck9HRGZaIUovLFhXKyYvJXRKVGI8KEUtUV07NGhpMmxhZ25yXzk0ImZaI1AqTlg5MDk/SD5WQG5fYlJFMEVZSWAiNSsuYTkuYlFCYCJNUGErIl1oSmdAUy48QFchSWFaN1BEZyQvN1hRYWgiVlAuM24wO3VWKGlQLj85L1lFSF0vPEovZllPZiYvKTlAI3RvLFlHZ2k6Qkw6N0YzRiE3PkNvN2UiI3BiRT9IL1NORCVoXUs9KzUhPldVTzk/NSItbjpUcipyU1NtR2lTclZYJCgrZD1xYm9zcFpnJDA+I0NOUWRVUnNtQVQ/TVJGXjspXmU1RmEvT10ocCs9Uis/JnJtLmY7J3QmRzhNKmNoOVcmaUApLTtQSDRpLUItOlFmbDVgZy88U09sa1Q0Rm8oUnVoMVY6Pz5zKC1vSCZyQW84LV9qO1JGOypEK2VNLExRKV4zOmJoZ18iXCsoIjxTVk80cSslX0ZeU2dNOFNIUk5GSCZzUjE6QFtaSlxqXD9LLkFSXiQvQXNtISQtZDhYaSY6UltEOVpBKzUlMUpdRH4+ZW5kc3RyZWFtCmVuZG9iagoxNyAwIG9iago8PAovRmlsdGVyIFsgL0FTQ0lJODVEZWNvZGUgL0ZsYXRlRGVjb2RlIF0gL0xlbmd0aCA0ODkKPj4Kc3RyZWFtCkdhczFaOWwmTjwmQUBQOUdmUVRzYS0qIkw5b15lMyJBNUJHQGtWIzRdUVMqX05bL1EuSik/QnM/ImFNJTVfaDpucEViQkJPJT1KaUpaZ3MhU2NzZDhoKkciY0wmKm0mbEhTJ1FyOCMiPUUqbUwuUkJhRFBmRzsoXkVgInQ2JyJQKTk7PTxBJilzLl9LQypxPiUuaj1WSzxtIXNaO2pAJidqVVUxTGVyKENhJ2FYN3FrajkhOjQ3W2k/RkdvdTFvcD1uIy1fTEVEPC1ybjY7J2JNJ0JYcEAuRWdTJilmZD43OSVaTj4zMiQmP000JiheYlBbUGkrWi5kL19aYSlWKSVXN3BMYi1eQjcrV2tfZXJEbjY5a1Y6ZEQ/aGZlXk1udGxoWzBWQzMiOklgVTZrLW49MSQ0RmEvWilyTV9rPGs9U2poW19MO11pcUIvNEhmUzZtLVFHXVkrbDJKKzooa1osXyI2JDlUJT8wXk1yPiNzOC9NTFkyQj5HN3IwYiliYmZAcGY4aWJMITonW2t1Y01VYy02Ol5eQ0hacFA+LTtCclRBKGc1JyJOVW9LJk8jQlMsWksyMUwzR2lHU1A5MCZySlomOHBuTjVJXCxuIkZdLlVmRDxXWU5ELyQzQiZqRyEzcG1pXGN+PmVuZHN0cmVhbQplbmRvYmoKMTggMCBvYmoKPDwKL0ZpbHRlciBbIC9BU0NJSTg1RGVjb2RlIC9GbGF0ZURlY29kZSBdIC9MZW5ndGggNTEwCj4+CnN0cmVhbQpHYXMyRjYnJ0pLJjtCVE8oJThaKjxKVlspOFBVISsmNGcmLE1TdDQsUm5UJE1ORXBAVUJgQzUqVl8jJj1PZWomO1A7ZEVvQjdaUzY4RGVSbGhES1FMOypbWi9CKmFiTzFnZmFHZyY5UVs+Tlwyal4sVSdmZjxWLDdqQ08kPVcmZzlkVWFlYzBfWSQiQSZeU2xWMTltcDZXMXBBWDs9bEpCcGEwUi9jWSNBbikoLUAtL0Q6NDAkVi48Vkw+KSwoYyQpIkpVUC9xOnM0Qy81Pl0mUSRwMlhuRlheY1hHNERmLjFBKUU/XVNcPCcha15cQTNoVnRYJG4oLlgqRy8wQjVbaklPNXBYI2RBbig6UCguKnVtLkdPOyV0OkZwKT85OEEnTmYqbFNFN2cvaGdBN3NBKjJ0REFyI2w5WXBgZWVaL1paVXBtNUU7V0BVTGc/OyRrck8uZyNnXm8+NURmMWgsJVgvW0VpVmA3K09zYW1dN2ZJV1k/RDdXNVBRKkNgWzNaQEM0JXAlKFsyJ1ZBW1p1LENwXihJaE1OZShHK1YuX1h0WUldKmxTXDNlQyQlKzdWNUptT1krQERZPSlFQmJOKHBGUjBtTzU8YV9zPktyO0ZudFdiZ0tuMTVZMF4yWywwbmxZSUoqUWFsXEAjOjVYLUdBXl5BbjZpZUkpfj5lbmRzdHJlYW0KZW5kb2JqCjE5IDAgb2JqCjw8Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDU0NAo+PgpzdHJlYW0KR2F0PSVfMmIhPSdZTlRaay4lTilgQlhMODxjK1sqXWk3PmBWJidAWF8yWjo0ckV0bj5JMzRQP20yZzpNPWdJLFllJyxIQktnXnIpbiUmYGY8cXUvUTYpQ01gVycmQCZJRGI1X3BVakc2YWFKYmhHKiQuS2lwOm5cTUEhMjpPJUczZ2Jxa1YibkU2QTNXJnFES29LbyQ2UG1fR3QvdTI6YipeQSxcXnQwQFdkMXFZWWkjIituQCdHODJUKUEnZmVMc25qKENULV5yK0A2LWUnMUBmQF1yZTxFZyljKlAnKjgzLmY3PGo0Y1tlcmdsai5TK0ExP1czKS9zT0VDIiUrZDFETjFiczhlTWFsQz9jbVVCL0w/R3RaLD4+TiouakwscjFUKXFNQWozJWVAQWh0QWFfVDg5W29VOkpUcTJ0MVFIPiU3VW8tUCRpW1diYjE0aUlxNTBAblpcVVxRTCdHYj1HZ1VcJ11qRiFbTyM9YE1Mam9xN1wiOXJNOzFxVSpdKjU7OCdWbDIndGw4UU0tcS10MkZIVTleNUkpYVwxLFFzay9dVj9TVmQrLypsPUNcYG0hO0IiTytfMEo8T3A8SGh0UzhrOHVjYzVlRVQlaUpqLj1xTEciUGpcdGY4S2daIl8hU0I0ZXFcUUxZZlRUL19zKmQoWk9VTD5MT0xBWEsvYy1MWE5SRUpmKW8vQDNvJlJETyJXKCNIIjNbJyp+PmVuZHN0cmVhbQplbmRvYmoKMjAgMCBvYmoKPDwKL0ZpbHRlciBbIC9BU0NJSTg1RGVjb2RlIC9GbGF0ZURlY29kZSBdIC9MZW5ndGggNDY1Cj4+CnN0cmVhbQpHYXQ9Zz9ZYjlKJ1pKdS4nXilfP19eM14xaDtiL1xfLWRcISklOzhLcGgvLXFgXm9AJ2hwby9mJ2thNDA2dU9eQHIsT2Y8ME5yak9WQEUjM2o4T21mJGNHJzhuK3FpSVlgPjlWX2lMP11MOD5cXzFZI2BLJ3NLQkRiUGAuaEUvIWIjMDgoYm9kYyVzaCxncWRVITA3PWUrVTY8dCRoLDwtTGouWW9bKmomIixyT0M7OylhPEcmYDQpNERtXUxpRjh0MUNgbkl0J0UzUSZNWWpoazRCX0FBTkM+Il5PRWhhVCs7U3BMOVonQT9xPWdcZThyOmNZNkAzYSEhZVc3WGtMZ1JfcD1ecSlMYGljPVc2TDdtRGcsWmA7S1JQPkgjYWFtPTY8ZEtqMzhuRWVcTWUtcFNaTUVrWDJAXVRiblRSc1U8ZlxKLjRcSUMqZy9wTUJxZiIhSDM6MyQ6JS9jPU1eQV9DRS1AJSlhc1JiUC5ZSCNEb01tNURgNUJzY2V0c3BzK29YN19ka1IwXFNuX2k1Wj9LLiEsLCo+W1hVXmJxclkrYTBnTTstZWswVD8vSzs+dVEyQkRhJUpoai9dU05EJFYwMCU2IWM0QS0kJFQufj5lbmRzdHJlYW0KZW5kb2JqCnhyZWYKMCAyMQowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwNjEgMDAwMDAgbiAKMDAwMDAwMDEwMiAwMDAwMCBuIAowMDAwMDAwMjA5IDAwMDAwIG4gCjAwMDAwMDAzMjEgMDAwMDAgbiAKMDAwMDAwMDUxNiAwMDAwMCBuIAowMDAwMDAwNzExIDAwMDAwIG4gCjAwMDAwMDA5MDYgMDAwMDAgbiAKMDAwMDAwMTEwMSAwMDAwMCBuIAowMDAwMDAxMjk2IDAwMDAwIG4gCjAwMDAwMDE0OTEgMDAwMDAgbiAKMDAwMDAwMTY4NyAwMDAwMCBuIAowMDAwMDAxNzU3IDAwMDAwIG4gCjAwMDAwMDIwMzggMDAwMDAgbiAKMDAwMDAwMjEzNSAwMDAwMCBuIAowMDAwMDAyODM1IDAwMDAwIG4gCjAwMDAwMDM0MjEgMDAwMDAgbiAKMDAwMDAwNDAwMSAwMDAwMCBuIAowMDAwMDA0NTgxIDAwMDAwIG4gCjAwMDAwMDUxODIgMDAwMDAgbiAKMDAwMDAwNTgxNyAwMDAwMCBuIAp0cmFpbGVyCjw8Ci9JRCAKWzxhOThlZTViNjYxZmY3ZjU4NTcwYjE0MTliOWUzN2U4NT48YTk4ZWU1YjY2MWZmN2Y1ODU3MGIxNDE5YjllMzdlODU+XQolIFJlcG9ydExhYiBnZW5lcmF0ZWQgUERGIGRvY3VtZW50IC0tIGRpZ2VzdCAob3BlbnNvdXJjZSkKCi9JbmZvIDEyIDAgUgovUm9vdCAxMSAwIFIKL1NpemUgMjEKPj4Kc3RhcnR4cmVmCjYzNzMKJSVFT0YK">Download AFRAH course book</a><p>By Aliyu and Abdallah Bichi</p></div><small>Snapchat contact link pending exact username confirmation.</small></section><footer><p><small>No relationship outcome is guaranteed. Respect boundaries and consent. This is an informational course, not professional counseling.</small></p></footer></main><script>function choose(plan){document.getElementById('selection').textContent=plan;document.getElementById('payment').classList.add('open');document.getElementById('payment').scrollIntoView({behavior:'smooth'})}async function copyDetails(){try{await navigator.clipboard.writeText('7055225548');document.getElementById('status').textContent='Account number copied.'}catch{document.getElementById('status').textContent='Please copy the number manually.'}}function showBook(){document.getElementById('book').hidden=false;document.getElementById('book').scrollIntoView({behavior:'smooth'})}</script></html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#24131d">
+<title>AFRAH — The Relationship Guide</title>
+
+<style>
+:root {
+  --bg:#190e15;
+  --panel:#281a23;
+  --gold:#e6bd91;
+  --pink:#d99eae;
+  --text:#fff2eb;
+  --muted:#c8b1ba;
+  --line:#60404e;
+}
+
+* {box-sizing:border-box}
+
+body {
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:Arial,sans-serif;
+  line-height:1.7;
+}
+
+button,a {font:inherit}
+
+header {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:22px 7%;
+  border-bottom:1px solid var(--line);
+}
+
+.logo {
+  font-family:Georgia,serif;
+  font-size:27px;
+  letter-spacing:5px;
+  color:var(--gold);
+}
+
+nav a {
+  color:var(--muted);
+  text-decoration:none;
+  margin-left:18px;
+  font-size:13px;
+}
+
+section {
+  max-width:1050px;
+  margin:auto;
+  padding:65px 24px;
+}
+
+.hero {
+  text-align:center;
+  padding-top:100px;
+  padding-bottom:100px;
+}
+
+.eyebrow {
+  color:var(--gold);
+  letter-spacing:4px;
+  font-size:11px;
+}
+
+h1,h2,h3 {
+  font-family:Georgia,serif;
+  font-weight:normal;
+}
+
+h1 {
+  font-size:clamp(48px,9vw,88px);
+  line-height:1.05;
+  margin:25px 0;
+}
+
+h2 {font-size:38px}
+h3 {font-size:25px;color:var(--gold)}
+
+p {color:var(--muted)}
+
+.btn {
+  display:inline-block;
+  padding:14px 25px;
+  border-radius:30px;
+  border:none;
+  background:var(--gold);
+  color:#281720;
+  font-weight:bold;
+  text-decoration:none;
+  cursor:pointer;
+  margin:8px 5px;
+}
+
+.btn.secondary {
+  background:transparent;
+  border:1px solid var(--gold);
+  color:var(--gold);
+}
+
+.grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:18px;
+}
+
+.card {
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:18px;
+  padding:25px;
+}
+
+.price {
+  font:42px Georgia,serif;
+  color:var(--gold);
+}
+
+.lesson-list {
+  display:grid;
+  gap:12px;
+}
+
+.lesson-button {
+  width:100%;
+  text-align:left;
+  padding:19px;
+  border-radius:13px;
+  border:1px solid var(--line);
+  background:var(--panel);
+  color:var(--text);
+  cursor:pointer;
+}
+
+.lesson-button:hover {
+  border-color:var(--gold);
+}
+
+.lesson {
+  display:none;
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:18px;
+  padding:28px;
+  margin-top:25px;
+}
+
+.lesson.active {display:block}
+
+.lesson-content {
+  max-width:750px;
+  margin:auto;
+}
+
+.exercise {
+  background:#38232e;
+  padding:20px;
+  border-radius:12px;
+  margin:20px 0;
+}
+
+textarea {
+  width:100%;
+  min-height:110px;
+  background:#1b1017;
+  border:1px solid var(--line);
+  border-radius:10px;
+  padding:14px;
+  color:white;
+  resize:vertical;
+}
+
+.progress {
+  height:7px;
+  background:#49303c;
+  border-radius:20px;
+  overflow:hidden;
+  margin:20px 0;
+}
+
+.progress-bar {
+  height:100%;
+  width:0;
+  background:var(--gold);
+  transition:.3s;
+}
+
+footer {
+  text-align:center;
+  border-top:1px solid var(--line);
+  padding:35px;
+  color:var(--muted);
+}
+
+.small {font-size:12px}
+
+[hidden] {display:none!important}
+
+@media(max-width:600px) {
+  header {padding:17px}
+  nav a {margin-left:8px;font-size:11px}
+  section {padding:45px 18px}
+  .hero {padding-top:75px;padding-bottom:75px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">AFRAH</div>
+  <nav>
+    <a href="#course">Course</a>
+    <a href="#plans">Plans</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="eyebrow">CONFIDENCE · CLARITY · CONNECTION</div>
+
+  <h1>Understand love.<br>Never lose yourself.</h1>
+
+  <p>
+    A practical relationship course for girls who want
+    confidence, healthier relationships and emotional clarity.
+  </p>
+
+  <a href="#course" class="btn">Explore the course</a>
+  <a href="#plans" class="btn secondary">View plans</a>
+</section>
+
+<section id="course">
+  <div class="eyebrow">THE AFRAH WORKBOOK</div>
+  <h2>Your relationship journey.</h2>
+
+  <p>
+    Eight lessons. Practical exercises. Honest reflection.
+    Learn at your own pace.
+  </p>
+
+  <div class="progress">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <p id="progressText">0 of 8 lessons completed</p>
+
+  <div class="lesson-list" id="lessonList"></div>
+
+  <article class="lesson" id="lessonReader">
+    <div class="lesson-content">
+      <div class="eyebrow" id="lessonNumber"></div>
+      <h2 id="lessonTitle"></h2>
+      <div id="lessonBody"></div>
+
+      <div class="exercise">
+        <h3>Your workbook</h3>
+        <p id="exercisePrompt"></p>
+
+        <textarea id="reflection"
+          placeholder="Write your thoughts here..."></textarea>
+
+        <button class="btn" onclick="saveReflection()">
+          Save reflection
+        </button>
+
+        <button class="btn secondary" onclick="completeLesson()">
+          Mark lesson complete
+        </button>
+      </div>
+
+      <button class="btn secondary" onclick="closeLesson()">
+        Back to lessons
+      </button>
+    </div>
+  </article>
+</section>
+
+<section id="plans">
+  <div class="eyebrow">YOUR NEXT CHAPTER</div>
+  <h2>Choose your experience.</h2>
+
+  <div class="grid">
+    <div class="card">
+      <p>01 / PRO</p>
+      <h3>Pro Plan</h3>
+      <div class="price">$39.99</div>
+      <p>Access to the core eight-lesson course and reflection workbook.</p>
+      <button class="btn" onclick="selectPlan('Pro Plan','$39.99')">
+        Choose Pro
+      </button>
+    </div>
+
+    <div class="card">
+      <p>02 / PREMIUM</p>
+      <h3>Premium Plan</h3>
+      <div class="price">$100</div>
+      <p>Premium course experience and additional reflection materials.</p>
+      <button class="btn" onclick="selectPlan('Premium Plan','$100')">
+        Choose Premium
+      </button>
+    </div>
+  </div>
+
+  <div class="card" id="payment" hidden style="margin-top:25px">
+    <h2>Bank transfer</h2>
+    <p id="selectedPlan"></p>
+
+    <p>Payment provider: <strong>PalmPay</strong></p>
+    <p>Account number: <strong>7055225548</strong></p>
+
+    <p class="small">
+      Please verify the account name and payment details before
+      making a transfer. Payment is not automatically verified
+      by this demonstration website.
+    </p>
+
+    <button class="btn" onclick="copyAccount()">
+      Copy account number
+    </button>
+
+    <p id="copyStatus"></p>
+  </div>
+</section>
+
+<section>
+  <div class="card">
+    <div class="eyebrow">A NOTE FROM AFRAH</div>
+    <h2>You deserve mutual respect.</h2>
+    <p>
+      This course cannot promise that an ex will return or that
+      another person will develop feelings. Its purpose is to help
+      you understand yourself, communicate clearly and make
+      healthy decisions.
+    </p>
+    <p class="small">
+      Created by Aliyu and Abdallah Bichi.
+      Educational material, not professional counselling.
+    </p>
+  </div>
+</section>
+
+<footer>
+  <div class="logo">AFRAH</div>
+  <p>Confidence. Communication. Reconnection.</p>
+  <p class="small">© 2026 AFRAH. All rights reserved.</p>
+</footer>
+
+<script>
+const lessons = [
+{
+title:"Understanding Yourself",
+body:`
+<h3>Lesson 1 — Start with yourself</h3>
+<p>Before trying to understand another person, understand your own needs.</p>
+<p>Healthy relationships are not built by pretending to be someone else.
+They are built through honesty, respect and understanding.</p>
+<h3>Know your standards</h3>
+<p>Think about the qualities you value in a relationship:
+trust, kindness, honesty, patience and communication.</p>
+<p>You should not have to abandon your personality to be loved.</p>
+`,
+exercise:"Write down five qualities you want in a healthy relationship."
+},
+{
+title:"Understanding Why Relationships End",
+body:`
+<h3>Lesson 2 — Looking back honestly</h3>
+<p>Relationships can end for many reasons: different expectations,
+poor communication, changing priorities or incompatibility.</p>
+<p>Try to understand what happened without blaming yourself for everything
+or placing all responsibility on the other person.</p>
+<h3>Facts versus assumptions</h3>
+<p>Separate what you know from what you imagine.
+A delayed reply does not automatically tell you what someone feels.</p>
+`,
+exercise:"What did you learn from your last relationship? What would you do differently?"
+},
+{
+title:"Building Confidence",
+body:`
+<h3>Lesson 3 — Your life is bigger than a relationship</h3>
+<p>Confidence grows when you build a life that matters to you.</p>
+<p>Make time for your education, hobbies, friendships, interests
+and personal goals.</p>
+<p>You do not need to compete with another girl or change your appearance
+to deserve respect.</p>
+<h3>Healthy confidence</h3>
+<p>Speak honestly. Respect yourself. Accept that you cannot control
+another person's choices.</p>
+`,
+exercise:"List three things you appreciate about your personality and three goals of your own."
+},
+{
+title:"Communication That Works",
+body:`
+<h3>Lesson 4 — Say what you mean</h3>
+<p>Good communication is honest, calm and respectful.</p>
+<p>Instead of expecting someone to guess what is wrong,
+explain how you feel and what you need.</p>
+<h3>Listening matters too</h3>
+<p>Allow the other person to speak. You can disagree without insulting,
+threatening or pressuring each other.</p>
+`,
+exercise:"Write an example of how you could express a concern calmly."
+},
+{
+title:"Understanding Your Ex",
+body:`
+<h3>Lesson 5 — Look at the relationship clearly</h3>
+<p>Missing someone does not always mean that getting back together
+is the healthiest choice.</p>
+<p>Think about why the relationship ended and whether the issues
+could realistically change.</p>
+<p>Both people must freely want to reconnect. One person's wish
+cannot replace the other's consent.</p>
+`,
+exercise:"What would need to change before reconnecting could be healthy?"
+},
+{
+title:"Reconnecting Respectfully",
+body:`
+<h3>Lesson 6 — An honest conversation</h3>
+<p>If contact is welcome, you can express your interest once,
+without pressure.</p>
+<p>For example:</p>
+<p><em>“I've had time to reflect on things. If you'd ever like
+to have a conversation, I'm open to it. If not, I respect that.”</em></p>
+<p>If someone says no, asks for space, blocks you or does not respond,
+respect that boundary. Do not use alternate accounts to get around it.</p>
+`,
+exercise:"Write a respectful message that communicates your feelings without demanding a response."
+},
+{
+title:"Recognising Unhealthy Patterns",
+body:`
+<h3>Lesson 7 — Respect is essential</h3>
+<p>Jealousy, threats, controlling behaviour, constant pressure
+and disrespect are not signs of healthy love.</p>
+<p>You deserve relationships where both people can express themselves
+and maintain their own friendships and interests.</p>
+<p>If a relationship makes you feel unsafe, seek support from someone
+you trust.</p>
+`,
+exercise:"Write down three boundaries that matter to you."
+},
+{
+title:"Moving Forward",
+body:`
+<h3>Lesson 8 — Your next chapter</h3>
+<p>Sometimes two people reconnect. Sometimes they move in different
+directions. Neither outcome defines your worth.</p>
+<p>Give yourself time. Stay connected to people who care about you.
+Keep working towards the life you want.</p>
+<h3>Your promise to yourself</h3>
+<p>I will respect my feelings, respect other people's boundaries
+and never measure my value by whether someone chooses me.</p>
+`,
+exercise:"Write a promise to yourself for the next chapter of your life."
+}
+];
+
+let current = -1;
+let completed = [];
+
+function renderLessons() {
+  const list = document.getElementById("lessonList");
+
+  lessons.forEach((lesson,index) => {
+    const button = document.createElement("button");
+    button.className = "lesson-button";
+    button.textContent =
+      (completed.includes(index) ? "✓ " : "") +
+      "LESSON " + (index+1) + " — " + lesson.title;
+
+    button.onclick = () => openLesson(index);
+    list.appendChild(button);
+  });
+
+  updateProgress();
+}
+
+function openLesson(index) {
+  current = index;
+  const lesson = lessons[index];
+
+  document.getElementById("lessonReader").classList.add("active");
+  document.getElementById("lessonNumber").textContent =
+    "LESSON " + (index+1) + " OF 8";
+
+  document.getElementById("lessonTitle").textContent = lesson.title;
+  document.getElementById("lessonBody").innerHTML = lesson.body;
+  document.getElementById("exercisePrompt").textContent = lesson.exercise;
+
+  document.getElementById("reflection").value =
+    localStorage.getItem("afrah-reflection-"+index) || "";
+
+  document.getElementById("lessonReader").scrollIntoView({
+    behavior:"smooth"
+  });
+}
+
+function saveReflection() {
+  if(current < 0) return;
+
+  localStorage.setItem(
+    "afrah-reflection-"+current,
+    document.getElementById("reflection").value
+  );
+
+  alert("Your reflection has been saved on this device.");
+}
+
+function completeLesson() {
+  if(current < 0) return;
+
+  if(!completed.includes(current)) completed.push(current);
+
+  localStorage.setItem("afrah-completed",JSON.stringify(completed));
+
+  updateProgress();
+  document.getElementById("lessonList").innerHTML = "";
+  renderLessons();
+
+  alert("Lesson completed!");
+}
+
+function updateProgress() {
+  const count = completed.length;
+
+  document.getElementById("progressBar").style.width =
+    (count / lessons.length * 100) + "%";
+
+  document.getElementById("progressText").textContent =
+    count + " of " + lessons.length + " lessons completed";
+}
+
+function closeLesson() {
+  document.getElementById("lessonReader").classList.remove("active");
+  document.getElementById("course").scrollIntoView({behavior:"smooth"});
+}
+
+function selectPlan(name,price) {
+  document.getElementById("payment").hidden = false;
+  document.getElementById("selectedPlan").textContent =
+    name + " — " + price;
+
+  document.getElementById("payment").scrollIntoView({
+    behavior:"smooth"
+  });
+}
+
+async function copyAccount() {
+  try {
+    await navigator.clipboard.writeText("7055225548");
+    document.getElementById("copyStatus").textContent =
+      "Account number copied.";
+  } catch {
+    document.getElementById("copyStatus").textContent =
+      "Please copy the account number manually.";
+  }
+}
+
+try {
+  completed = JSON.parse(
+    localStorage.getItem("afrah-completed") || "[]"
+  );
+} catch {
+  completed = [];
+}
+
+renderLessons();
+</script>
+
+</body>
+</html>
